@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153d2c">
+  <title>Navidad para Lidia 🎄</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <div class="snow" aria-hidden="true">❄️　　✦　　 ❄️　　 ✧　　❄️</div>
+    <div class="topline"><span>✨ UNA SORPRESA NAVIDEÑA ✨</span></div>
+
+    <section class="screen active" id="welcome">
+      <div class="ornament">🎄</div>
+      <p class="eyebrow">25 DE DICIEMBRE</p>
+      <h1>¡Feliz Navidad,<br><em>Lidia</em>!</h1>
+      <p class="lead">Si este año te has portado bien, pincha abajo y accede a los regalos.</p>
+      <div class="gift-illustration" aria-hidden="true">
+        <span class="gift gift-one">🎁</span><span class="gift gift-two">🎁</span><span class="gift gift-three">🎀</span>
+      </div>
+      <button class="primary" data-next="clue">DESCUBRIR MIS REGALOS <span>→</span></button>
+    </section>
+
+    <section class="screen" id="clue">
+      <p class="eyebrow">REGALO NÚMERO 1</p>
+      <div class="big-emoji">🕵️‍♀️🎄</div>
+      <h2>Una pequeña pista...</h2>
+      <p class="lead">Últimamente estamos jugando mucho a un deporte...</p>
+      <div class="note">
+        Mira en el cajón de abajo de la oficina, donde estuvo montada la impresora, a ver qué hay.
+        <strong>Después dale al botón. 😉</strong>
+      </div>
+      <button class="primary" data-next="padel">¡YA LO HE ENCONTRADO! 🎁</button>
+    </section>
+
+    <section class="screen" id="padel">
+      <p class="eyebrow">¡SORPRESA!</p>
+      <div class="court-art" role="img" aria-label="Dos bolas amarillas de pádel sobre una pista">
+        <div class="court-lines"></div>
+        <span class="ball ball-a">🎾</span><span class="ball ball-b">🎾</span>
+      </div>
+      <h2>¡Unas bolas de pádel!</h2>
+      <p class="quote">«Espero que con estas me ganes» 😂</p>
+      <p class="small">¡A disfrutarlas! ❤️</p>
+      <button class="primary" data-next="quiz">CONTINUAR CON EL SIGUIENTE REGALO <span>→</span></button>
+    </section>
+
+    <section class="screen" id="quiz">
+      <p class="eyebrow">REGALO NÚMERO 2</p>
+      <div class="mic-art" aria-hidden="true">🎙️</div>
+      <h2>Vamos a ver cuánto sabes...</h2>
+      <p class="lead">Últimamente escuchas también mucho un podcast en el que la gente va y cuenta cosas graciosas...</p>
+      <p class="question">¿Cuál es?</p>
+      <div class="answers">
+        <button class="answer" data-answer="wrong">A) Estirando el chicle</button>
+        <button class="answer" data-answer="correct">B) La Ruina</button>
+        <button class="answer" data-answer="wrong">C) Nadie Sabe Nada</button>
+        <button class="answer" data-answer="wrong">D) Tengo un Plan</button>
+      </div>
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+    </section>
+
+    <section class="screen" id="won">
+      <div class="confetti" aria-hidden="true">🎉 ✨ 🎊 ✨ 🎉</div>
+      <p class="eyebrow">¡LO HAS ADIVINADO!</p>
+      <h1>¡¡Enhorabuena!!</h1>
+      <div class="ticket" role="img" aria-label="Entrada de regalo para el podcast La Ruina">
+        <div class="ticket-icon">🎟️</div>
+        <div class="ticket-name">LA RUINA</div>
+        <div class="ticket-sub">PODCAST · EN DIRECTO</div>
+      </div>
+      <h2 class="win-title">¡Has ganado unas entradas!</h2>
+      <p class="lead">Ahora solo falta elegir fecha. 😏</p>
+      <p class="small">¡Prepárate para reírte mucho! ❤️</p>
+      <button class="secondary" id="restart">Volver a ver la sorpresa ↺</button>
+    </section>
+
+    <footer>Hecho con ❤️ y un poquito de magia navideña</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

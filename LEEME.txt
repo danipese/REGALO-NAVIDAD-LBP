@@ -1,0 +1,20 @@
+REGALO DE NAVIDAD PARA LIDIA
+
+Archivos:
+- index.html
+- styles.css
+- script.js
+
+Cómo probarlo:
+1. Descomprime la carpeta.
+2. Abre index.html en Chrome, Edge o cualquier navegador.
+3. En el móvil, puedes abrir el archivo desde Descargas o enviártelo.
+
+Cómo publicarlo en GitHub Pages:
+1. Crea un repositorio público en GitHub.
+2. Sube los tres archivos a la raíz del repositorio.
+3. En Settings > Pages, selecciona Deploy from a branch.
+4. Selecciona la rama main y la carpeta /(root), y guarda.
+5. GitHub te dará un enlace público para compartir con Lidia.
+
+La aplicación funciona en móvil y ordenador. No necesita instalar nada ni tiene dependencias para las interacciones.
