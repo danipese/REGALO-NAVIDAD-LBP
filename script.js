@@ -1,54 +1,55 @@
+
 document.addEventListener("DOMContentLoaded", () => {
-const screens = document.querySelectorAll(".screen");
+  const screens = document.querySelectorAll(".screen");
 
-función mostrarPantalla(id) {
-pantallas.forEach(pantalla => {
-pantalla.classList.remove("active");
-});
+  function mostrarPantalla(id) {
+    screens.forEach(screen => {
+      screen.classList.remove("active");
+    });
 
-const nextScreen = document.getElementById(id);
+    const nextScreen = document.getElementById(id);
 
-si (siguientePantalla) {
-nextScreen.classList.add("active");
-ventana.desplazarHasta(0, 0);
-}
-}
+    if (nextScreen) {
+      nextScreen.classList.add("active");
+      window.scrollTo(0, 0);
+    }
+  }
 
-// Botones para avanzar entre pantallas
-document.querySelectorAll("[data-next]").forEach(button => {
-botón.addEventListener("click", () => {
-mostrarPantalla(botón.conjunto de datos.siguiente);
-});
-});
+  // Botones para avanzar entre pantallas
+  document.querySelectorAll("[data-next]").forEach(button => {
+    button.addEventListener("click", () => {
+      mostrarPantalla(button.dataset.next);
+    });
+  });
 
-// Respuestas del concurso
-const respuestas = document.querySelectorAll(".respuesta");
-const feedback = document.getElementById("feedback");
+  // Respuestas del concurso
+  const respuestas = document.querySelectorAll(".answer");
+  const feedback = document.getElementById("feedback");
 
-respuestas.forEach(botón => {
-botón.addEventListener("click", () => {
-si (button.dataset.answer === "correcto") {
-feedback.textContent = "¡Correcto! ¡Has ganado! 🎉";
-feedback.className = "feedback correcto";
+  respuestas.forEach(button => {
+    button.addEventListener("click", () => {
+      if (button.dataset.answer === "correct") {
+        feedback.textContent = "¡Correcto! ¡Has ganado! 🎉";
+        feedback.className = "feedback correct";
 
-setTimeout(() => {
-mostrarPantalla("ganó");
-}, 900);
-} demás {
-feedback.textContent =
-"¡Uy! Esa no es... ¡Inténtalo de nuevo! 😉";
-feedback.className = "feedback wrong";
-}
-});
-});
+        setTimeout(() => {
+          mostrarPantalla("won");
+        }, 900);
+      } else {
+        feedback.textContent =
+          "¡Uy! Esa no es... ¡Inténtalo de nuevo! 😉";
+        feedback.className = "feedback wrong";
+      }
+    });
+  });
 
-// Volver a empezar
-const restart = document.getElementById("restart");
+  // Volver a empezar
+  const restart = document.getElementById("restart");
 
-si (reiniciar) {
-reiniciar.addEventListener("click", () => {
-feedback.textContent = "";
-mostrarPantalla("bienvenido");
-});
-}
+  if (restart) {
+    restart.addEventListener("click", () => {
+      feedback.textContent = "";
+      mostrarPantalla("welcome");
+    });
+  }
 });
